@@ -259,7 +259,7 @@ export default function Contact() {
               <div className="bg-surface-raised rounded-3xl p-8 border border-hairline/10">
                 <div className="flex items-center gap-3 mb-6"><Calendar className="w-5 h-5 text-teal" /><h3 className="font-bold text-ink">What To Expect</h3></div>
                 <div className="space-y-4">
-                  {["A reply within one working day", "A 30-minute walkthrough using a relevant contractor workflow", "A clear recommendation on the right tier", "No obligation and no hard sell"].map(item => (
+                  {["A reply within one working day", "A 20-minute walkthrough using a relevant contractor workflow", "A clear recommendation on the right tier", "No obligation and no hard sell"].map(item => (
                     <div key={item} className="flex items-start gap-3">
                       <CheckCircle className="w-4 h-4 text-teal shrink-0 mt-0.5" />
                       <span className="text-sm text-ink-secondary">{item}</span>

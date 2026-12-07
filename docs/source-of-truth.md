@@ -62,3 +62,9 @@ Name every Base44 checkpoint `<what changed> (github <commit sha>)`, using the c
 - Set the GitHub default branch to `main` (repository settings). It is still the historical audit branch, so new clones default to the wrong code until this is done.
 - Create the baseline tag. The tag could not be pushed from the environment, so create it on `2d36d1e` in the GitHub UI or with `git tag`.
 - Decide whether to connect Base44's GitHub integration to a new repository. That removes the manual mirror, and it is the supported route. See `docs/baseline-manifest.md`.
+
+## 8. Mirror log
+
+| Date | Base44 checkpoint (deployed) | Base44 commit | Rollback checkpoint | Notes |
+| --- | --- | --- | --- | --- |
+| 7 Dec 2026 | `6b1741952fc01d2164fa4240` | `cf4738e` | `6b149eb0ad440be0857613fb` (5 Dec live, `ce9ff9b`) | Resources and £49 Construction Administration Pack release. Full tree copied from `git archive` of Base44 main; all 199 Base44 files verified by git blob hash. GitHub-only files: this runbook, `CLAUDE.md`, `docs/baseline-manifest.md`, `scripts/brand-guard.*`, `.github/workflows/brand-guard.yml`. Base44-only settings (SEO, social image, logo, workflows, data) are listed in `docs/launch/2026-12-07-launch-readiness.md`. |

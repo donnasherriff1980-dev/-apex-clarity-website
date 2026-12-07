@@ -18,10 +18,11 @@ import ResetPassword from '@/pages/ResetPassword';
 import SiteLayout from '@/components/layout/SiteLayout';
 
 // Pages
-import Home from '@/pages/Home';
+import ConceptDHome from '@/pages/ConceptDHome';
 import About from '@/pages/About';
 import Industries from '@/pages/Industries';
 import Resources from '@/pages/Resources';
+import ResourceAdminPack from '@/pages/ResourceAdminPack';
 import Contact from '@/pages/Contact';
 import Privacy from '@/pages/Privacy';
 import Terms from '@/pages/Terms';
@@ -62,8 +63,10 @@ const AuthenticatedApp = () => {
       <Route path="/forgot-password" element={<ForgotPassword />} />
       <Route path="/reset-password" element={<ResetPassword />} />
 
+      {/* Home: Concept D renders full-screen, outside the site header and footer. */}
+      <Route path="/" element={<ConceptDHome />} />
+
       <Route element={<SiteLayout />}>
-        <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/vision" element={<Vision />} />
         <Route path="/hs-support" element={<HSSupport />} />
@@ -74,6 +77,7 @@ const AuthenticatedApp = () => {
         <Route path="/industries" element={<Industries />} />
         <Route path="/case-studies" element={<CaseStudies />} />
         <Route path="/resources" element={<Resources />} />
+        <Route path="/resources/construction-administration-pack" element={<ResourceAdminPack />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/privacy" element={<Privacy />} />
         <Route path="/terms" element={<Terms />} />

@@ -11,7 +11,7 @@ import { SOLUTIONS_BY_SLUG } from "@/lib/solutions";
 // stays on the individual /solutions/:slug pages.
 const GROUPS = [
   { label: "Run the work", title: "Projects, jobs and actions", blurb: "The operational spine everything else attaches to.", slugs: ["projects"] },
-  { label: "Keep the evidence", title: "Documents and people", blurb: "Controlled documents and competence evidence held against the work.", slugs: ["documents", "competence"] },
+  { label: "Keep the evidence", title: "Documents and people", blurb: "Documents and competence evidence held against the work.", slugs: ["documents", "competence"] },
   { label: "Govern it", title: "Approvals and control of work", blurb: "Recorded decisions, permits through their full life, and one view of what is outstanding.", slugs: ["audits", "permits"] },
   { label: "Health & Safety controls", title: "Built into the platform", blurb: "H&S records governed on the same lifecycle as everything else.", slugs: ["health-safety", "risk-assessments", "rams", "toolbox-talks", "emergency-arrangements"] },
 ];

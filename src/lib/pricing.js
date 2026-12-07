@@ -13,8 +13,11 @@
  *     differences. None of those have been approved. Tiers are presented by
  *     customer scale and use case, and the exact fit is agreed in a
  *     conversation.
- *  2. Do NOT add an onboarding, setup or implementation fee. There is none
- *     at this stage.
+ *  2. Published prices are limited to what the founder decided on 24/10/2026
+ *     (Production docs/commercial/kenvio-pricing-and-pilot-offer.md): the
+ *     website may say "Founder Pilot: £495 set-up, £395 a month" and
+ *     "standard packages from £149 a month". Do NOT publish the full price
+ *     table, and do not add VAT wording.
  *  3. The subscription NEVER includes consultancy, advisory hours, document
  *     authoring, site visits or management of a customer's H&S function.
  *     SUBSCRIPTION_EXCLUSION_STATEMENT below must stay visible on the page.
@@ -33,16 +36,21 @@ export const PRICING_POSITIONING = {
 };
 
 /**
- * Commercial working prices, approved by the founder.
- * Always rendered as "£X per month + VAT". Enterprise is deliberately
- * unpriced: it is scoped, not listed.
+ * Package names and fit. Only the entry price ("from £149 a month") is
+ * published; the other packages are priced with the customer in a demo.
+ * Enterprise is deliberately unpriced: it is scoped, not listed.
  */
+export const FOUNDER_PILOT = {
+  headline: "Founder Pilot: £495 set-up, £395 a month",
+  detail: "A 90-day pilot for founding companies. Standard packages from £149 a month.",
+};
+
 export const TIERS = [
   {
     name: "Core",
-    price: "£299",
+    price: "From £149",
     period: "/month",
-    vat: "+ VAT",
+    vat: "Per organisation",
     fits: "Smaller contractors",
     summary:
       "For contractors bringing their operations, H&S governance and compliance evidence into one system for the first time.",
@@ -57,9 +65,9 @@ export const TIERS = [
   },
   {
     name: "Growth",
-    price: "£599",
-    period: "/month",
-    vat: "+ VAT",
+    price: "Ask us",
+    period: null,
+    vat: "Confirmed with you in a demo",
     fits: "Growing contractors",
     summary:
       "For contractors running work across multiple projects, sites and crews who need visibility of what is outstanding.",
@@ -76,9 +84,9 @@ export const TIERS = [
   },
   {
     name: "Business",
-    price: "£999",
-    period: "/month",
-    vat: "+ VAT",
+    price: "Ask us",
+    period: null,
+    vat: "Confirmed with you in a demo",
     fits: "Established contractors",
     summary:
       "For established contractors with several teams, a supply chain to manage and regular external scrutiny.",
@@ -118,11 +126,13 @@ export const SUBSCRIPTION_INCLUDES = [
   "Organisations, sites, projects and jobs",
   "Actions and work management, with owners and due dates",
   "Competence requirements and evidence records with expiry dates",
-  "Document control with expiry dates and bulk import",
+  "Documents with expiry dates and bulk import, drawings and RFIs",
   "An approvals queue with recorded decision reasons",
   "A governance overview of everything outstanding",
   "A recorded review and approval history on governed records",
   "Permits and permit templates, including hand-back with completion state",
+  "Inspections that raise actions, and temporary works held against the job",
+  "Quotations tracked to a decision, and commercial control on every job: variations, purchase orders, supplier invoices, payment applications, budget and forecast margin",
   "Health & Safety controls: risk assessments and COSHH from a reusable hazard library, method statements and RAMS packs, toolbox talks and attendance, emergency arrangements with review and test dates",
   "Lucy, the governed AI assistant built into the platform",
 ];
@@ -135,7 +145,7 @@ export const SUBSCRIPTION_EXCLUSION_STATEMENT =
   "Health & Safety support and consultancy services are not included in the software subscription.";
 
 export const PRICING_NOTES = [
-  "Prices are per organisation, per month, and exclude VAT.",
+  "Prices are per organisation, per month.",
   SUBSCRIPTION_EXCLUSION_STATEMENT,
   "Tiers are set by the scale and complexity of your operation and how you intend to use the platform. We agree the right fit with you before you commit to anything.",
   "Kenvio holds and governs your compliance evidence. It does not certify your compliance, and it does not transfer your legal duties — under the Health and Safety at Work etc. Act 1974 the duty holder remains responsible.",

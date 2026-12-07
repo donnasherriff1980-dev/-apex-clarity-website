@@ -2,16 +2,12 @@ import React from "react";
 import { motion } from "framer-motion";
 import SEO from "@/components/common/SEO";
 
-// LEGAL ENTITY — HOLD: fill these in once the registered company details are
-// supplied. Do not substitute a guess. Until then the placeholders render as-is
-// so the page cannot be mistaken for finished.
-const CONTROLLER_NAME = "[Registered company name]";
-const COMPANY_NUMBER = "[Company number]";
-const REGISTERED_IN = "[England and Wales / Scotland / Northern Ireland]";
-const REGISTERED_OFFICE = "[Registered office address]";
-// EMAIL — HOLD: replace with the Kenvio privacy contact once the mailbox is
-// confirmed active.
-const PRIVACY_EMAIL = "[Privacy contact email]";
+import { BUSINESS, SHOP_URL } from "@/lib/business";
+
+// Kenvio is the trading name of a sole trader (owner confirmed 5 Dec 2026), so the
+// controller is the owner personally. The business address is added in business.js.
+const CONTROLLER_NAME = BUSINESS.owner;
+const PRIVACY_EMAIL = BUSINESS.email;
 
 // ANALYTICS — this policy states that no analytics tracking runs. That is true
 // because Base44 SDK analytics and the vite analyticsTracker are both switched
@@ -21,8 +17,8 @@ const SECTIONS = [
   {
     title: "1. Who we are",
     body: [
-      `This website is operated by ${CONTROLLER_NAME}, trading as Kenvio, a company registered in ${REGISTERED_IN} under company number ${COMPANY_NUMBER}, with its registered office at ${REGISTERED_OFFICE}.`,
-      `${CONTROLLER_NAME} is the controller of the personal data described in this policy. You can contact us about anything in this policy at ${PRIVACY_EMAIL}.`,
+      `This website is operated by ${CONTROLLER_NAME}, a sole trader trading as Kenvio${BUSINESS.address ? `, of ${BUSINESS.address}` : ""}.`,
+      `${CONTROLLER_NAME} (trading as Kenvio) is the controller of the personal data described in this policy. You can contact us about anything in this policy at ${PRIVACY_EMAIL}.`,
       "This policy covers personal data collected through this website — enquiries, demo requests, update sign-ups and basic website usage. Personal data held inside the Kenvio platform on behalf of a customer is governed by that customer's agreement with us, and in that context the customer is normally the controller.",
     ],
   },
@@ -53,6 +49,7 @@ const SECTIONS = [
       "Base44, the platform that hosts this website, stores form submissions and delivers the website to your browser. Base44 acts as our processor and uses its own infrastructure sub-processors.",
       "Google Fonts, which serves the typeface this website uses. Your browser requests the font files from Google, which receives your IP address as part of that request.",
       "Our email provider, when we correspond with you.",
+      ...(SHOP_URL ? ["Kenvio Resources toolkits are sold through our Payhip store, with payment taken by Stripe. When you buy from the store, the store's own privacy notice, shown at checkout, explains how your order details are used."] : []),
       "Professional advisers, and authorities where the law requires it.",
       "We only share what each recipient needs, and our processors may only use your data on our instructions.",
     ],
@@ -116,7 +113,7 @@ export default function Privacy() {
       <section className="pt-32 pb-16 bg-brand-dark">
         <div className="max-w-4xl mx-auto px-6"><motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }}>
           <h1 className="text-4xl font-black text-white mb-4">Privacy Policy</h1>
-          <p className="text-white/40">Last updated: September 2026</p>
+          <p className="text-white/40">Last updated: December 2026</p>
         </motion.div></div>
       </section>
       <section className="py-20 bg-surface">

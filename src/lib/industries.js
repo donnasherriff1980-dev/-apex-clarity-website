@@ -24,7 +24,7 @@ export const INDUSTRIES = [
     evidence: [
         "Every property a job, every job linked to its site and programme",
         "Competence evidence by role and licence before work is assigned",
-        "Property file assembled from live records for funder and TrustMark audit",
+        "Documents and evidence held against each property, ready for funder and TrustMark requests",
         "Toolbox talks and permit hand-back recorded against the property",
       ],
     accent: "from-violet-500 to-purple-500",
@@ -44,7 +44,7 @@ export const INDUSTRIES = [
     evidence: [
         "Jobs, actions and hand-over held against each site",
         "Gas Safe, NICEIC/NAPIT and F-Gas requirements defined per role",
-        "Controlled documents with superseded-version warnings",
+        "Documents with expiry dates held against each site and job",
         "Permit templates, COSHH assessments and emergency arrangements per site",
       ],
     accent: "from-teal-500 to-emerald-500",
@@ -84,7 +84,7 @@ export const INDUSTRIES = [
     evidence: [
         "Planned and reactive jobs with actions tracked to close",
         "Competence expectations per engineering role",
-        "Bulk import for existing back catalogues, evidence per asset",
+        "Bulk import for existing document back catalogues, held per site",
         "Permits issued, extended and handed back",
       ],
     accent: "from-cyan-500 to-blue-500",
@@ -124,7 +124,7 @@ export const INDUSTRIES = [
     evidence: [
         "Jobs and actions kept current so nothing is rebuilt for an audit",
         "Competence evidence gaps surfaced early",
-        "Pre-qualification evidence assembled from live records",
+        "Pre-qualification evidence kept current in live records",
         "RAMS, toolbox talk records and governance overview of what is outstanding",
       ],
     accent: "from-blue-500 to-indigo-500",

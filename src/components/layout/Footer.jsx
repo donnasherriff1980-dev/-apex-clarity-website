@@ -7,6 +7,7 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { submitLead } from "@/lib/leads";
 import { useTheme } from "@/lib/ThemeContext";
 import { PLATFORM_AREAS } from "@/lib/platformAreas";
+import { BUSINESS, SHOP_URL, PLATFORM_LOGIN_URL } from "@/lib/business";
 
 const product = [{ label: "Platform", path: "/platform" }].concat(PLATFORM_AREAS.map((a) => ({ label: a.title, path: a.path })));
 
@@ -118,7 +119,7 @@ export default function Footer() {
                 <Mail className="w-4 h-4" /> info@kenvio.co.uk
               </a>
               <div className="flex items-center gap-2 text-ink-secondary">
-                <MapPin className="w-4 h-4" /> United Kingdom
+                <MapPin className="w-4 h-4" /> {BUSINESS.address || "United Kingdom"}
               </div>
             </div>
           </div>
@@ -156,6 +157,16 @@ export default function Footer() {
                   <Link to={c.path} className="text-sm text-ink-secondary hover:text-ink transition-colors">{c.label}</Link>
                 </li>
               ))}
+              {SHOP_URL && (
+                <li>
+                  <Link to="/resources" className="text-sm text-ink-secondary hover:text-ink transition-colors">Resources</Link>
+                </li>
+              )}
+              {PLATFORM_LOGIN_URL && (
+                <li>
+                  <a href={PLATFORM_LOGIN_URL} className="text-sm text-ink-secondary hover:text-ink transition-colors">Customer log in</a>
+                </li>
+              )}
             </ul>
 
           </div>
@@ -166,9 +177,7 @@ export default function Footer() {
       <div className="border-t border-hairline/8">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 py-6 flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="text-center md:text-left">
-            {/* LEGAL ENTITY — HOLD: "Apex Clarity Ltd" stays until the registered
-                company name and number are confirmed. Do not substitute a guess. */}
-            <p className="text-sm text-ink-secondary/70">© 2026 Apex Clarity Ltd. All rights reserved.</p>
+            <p className="text-sm text-ink-secondary/70">© 2026 {BUSINESS.legalLine}. All rights reserved.</p>
           </div>
           <p className="text-sm text-ink-secondary/70">Control the work. Keep the evidence.</p>
         </div>

@@ -13,10 +13,11 @@ import { useDeclareHeaderSurface } from "@/lib/HeaderSurfaceContext";
 
 const DEMO = "/contact?type=demo";
 
-// The Northgate Retrofit & Mechanical Ltd demo environment. Null until it is
-// live; when set, the "See Kenvio working" section and the final CTA link
-// straight to it instead of the contact form.
-const DEMO_ENVIRONMENT_URL = "https://apex-clarity-demo.base44.app";
+// The Northgate Retrofit & Mechanical Ltd demo environment. Null until a
+// Kenvio-branded, prospect-ready demo address exists; when set, the "See
+// Kenvio working" section and the final CTA link straight to it instead of
+// the contact form. (The previous address carried the old brand name.)
+const DEMO_ENVIRONMENT_URL = null;
 
 // Everything below describes what ships today. Nothing here claims a
 // capability, an outcome or a customer that cannot be shown on a demo.
@@ -50,7 +51,7 @@ const AREAS = [
   {
     icon: FolderOpen,
     title: "Documents & Evidence",
-    detail: "Controlled documents held against the organisation, site or job they belong to, with bulk import for existing records.",
+    detail: "Documents held against the organisation, site or job they belong to, with expiry dates and bulk import for existing records.",
     path: "/solutions/documents",
   },
   {
@@ -351,7 +352,7 @@ export default function Platform() {
         <div className="relative max-w-3xl mx-auto px-6 lg:px-8 text-center">
           <h2 className="text-4xl md:text-5xl font-black text-white mb-6">See Kenvio on a real contractor workflow</h2>
           <p className="text-lg text-white/50 mb-10 max-w-xl mx-auto">
-            A 30-minute walkthrough against a job that looks like yours, and an honest answer on which tier fits.
+            A 20-minute walkthrough against a job that looks like yours, and an honest answer on which tier fits.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link to={DEMO}>

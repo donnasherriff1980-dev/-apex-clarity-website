@@ -7,6 +7,7 @@ import ThemeToggle from "@/components/common/ThemeToggle";
 import { useHeaderSurface } from "@/lib/HeaderSurfaceContext";
 import { useTheme } from "@/lib/ThemeContext";
 import { SOLUTIONS } from "@/lib/solutions";
+import { SHOP_URL, PLATFORM_LOGIN_URL } from "@/lib/business";
 
 // Compact Solutions menu: six answers to "what does Kenvio help me manage?"
 // Individual H&S modules (RAMS, toolbox talks, COSHH, emergency arrangements)
@@ -15,7 +16,7 @@ const SOLUTION_MENU = [
   { key: "projects", slug: "projects", label: "Run Projects & Jobs", desc: "The structure every record attaches to" },
   { key: "actions", slug: "projects", label: "Manage Work & Actions", desc: "Owners, due dates, what is outstanding" },
   { key: "competence", slug: "competence", label: "Manage People & Competence", desc: "Expected evidence by role" },
-  { key: "documents", slug: "documents", label: "Control Documents & Evidence", desc: "Controlled documents, bulk import" },
+  { key: "documents", slug: "documents", label: "Control Documents & Evidence", desc: "Documents, expiry dates, bulk import" },
   { key: "approvals", slug: "audits", label: "Manage Approvals & Permits", desc: "Recorded decisions, control of work" },
   { key: "health-safety", slug: "health-safety", label: "Health & Safety Controls", desc: "RAMS, COSHH, talks, emergency arrangements" },
 ];
@@ -166,11 +167,21 @@ export default function Navbar() {
                 </Link>
               )
             )}
+            {SHOP_URL && (
+              <Link to="/resources" className={`px-4 py-2 text-sm font-medium transition-colors rounded-lg ${fg}`}>
+                Resources
+              </Link>
+            )}
           </nav>
 
           {/* Desktop CTAs */}
           <div className="hidden lg:flex items-center gap-3">
             <ThemeToggle inverse={!scrolled && surface === "dark"} />
+            {PLATFORM_LOGIN_URL && (
+              <a href={PLATFORM_LOGIN_URL} className={`px-3 py-2 text-sm font-medium transition-colors rounded-lg ${fg}`}>
+                Log in
+              </a>
+            )}
             <Link to="/contact?type=demo">
               <Button className="bg-teal text-canvas hover:bg-teal/90 font-semibold text-sm h-9 px-5 rounded-xl focus-visible:ring-2 focus-visible:ring-teal focus-visible:ring-offset-2 focus-visible:ring-offset-canvas">
                 Book a Demo
@@ -224,9 +235,19 @@ export default function Navbar() {
                   {link.label}
                 </Link>
               ))}
+              {SHOP_URL && (
+                <Link to="/resources" className="block px-4 py-3 text-sm text-ink/70 hover:text-ink rounded-xl hover:bg-hairline/5">
+                  Resources
+                </Link>
+              )}
               <Link to="/contact" className="block px-4 py-3 text-sm text-ink/70 hover:text-ink rounded-xl hover:bg-hairline/5">
                 Contact
               </Link>
+              {PLATFORM_LOGIN_URL && (
+                <a href={PLATFORM_LOGIN_URL} className="block px-4 py-3 text-sm text-ink/70 hover:text-ink rounded-xl hover:bg-hairline/5">
+                  Log in
+                </a>
+              )}
               <div className="pt-4">
                 <Link to="/contact?type=demo">
                   <Button className="w-full bg-teal text-canvas hover:bg-teal/90 font-semibold">Book a Demo</Button>

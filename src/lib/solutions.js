@@ -197,17 +197,17 @@ export const SOLUTIONS = [
   {
     slug: "documents",
     title: "Document Control & Evidence",
-    navDesc: "Controlled documents and bulk import",
+    navDesc: "Documents, expiry dates and bulk import",
     icon: FolderOpen,
     color: "text-cyan-400",
     bg: "bg-cyan-400/10",
     accent: "from-cyan-500 to-blue-500",
     summary:
-      "Controlled documents held against the organisations, sites and jobs they belong to — with bulk import for onboarding.",
+      "Documents held against the organisations, sites and jobs they belong to, with expiry dates and bulk import for onboarding.",
     benefits: [
       "Documents held against organisation, site and job",
       "Document type classification",
-      "Search across controlled documents",
+      "Expiry dates recorded against documents",
       "Bulk import for onboarding existing records",
       "Permission-gated access",
       "Evidence linked to the work it relates to",

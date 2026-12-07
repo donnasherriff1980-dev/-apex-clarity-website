@@ -16,9 +16,13 @@ import { createClientFromRequest } from 'npm:@base44/sdk@0.8.38';
 //     who receives the email, so the public function cannot be turned into a
 //     relay. The Lead's own fields are only ever the email's content.
 //   - Delivery uses the built-in Core.SendEmail integration, which delivers
-//     to registered app users; the recipient is the app's admin account.
+//     to registered app users. info@kenvio.co.uk is the primary business
+//     contact (owner, 5 Dec 2026); the admin account's Gmail stays as a
+//     fallback, and each address is tried on its own so one failure cannot
+//     stop the other. If neither is delivered, the claim is released so the
+//     next run can retry.
 
-const RECIPIENT = 'donnasherriff52@gmail.com';
+const RECIPIENTS = ['info@kenvio.co.uk', 'donnasherriff52@gmail.com'];
 const APP_ID = '6a24770b8156364d64a8152b';
 
 function line(label, value) {
@@ -85,10 +89,19 @@ Deno.serve(async (req) => {
       `Record: https://app.base44.com/apps/${APP_ID}/data/Lead/${leadId}`,
     ].join('\n');
 
-      await base44.asServiceRole.integrations.Core.SendEmail({ to: RECIPIENT, subject, body: text });
-      results.push({ lead_id: leadId, status: 'sent', notified_at: notifiedAt });
+      const sent = [], failed = [];
+      for (const to of RECIPIENTS) {
+        try { await base44.asServiceRole.integrations.Core.SendEmail({ to, subject, body: text }); sent.push(to); }
+        catch (e) { failed.push({ to, error: String(e?.message || e) }); }
+      }
+      if (sent.length === 0) {
+        await base44.asServiceRole.entities.Lead.update(leadId, { notified_at: null });
+        results.push({ lead_id: leadId, status: 'failed', failed });
+        continue;
+      }
+      results.push({ lead_id: leadId, status: 'sent', notified_at: notifiedAt, sent, failed });
     }
-    return Response.json({ status: 'ok', to: RECIPIENT, received_keys: Object.keys(body || {}), results });
+    return Response.json({ status: 'ok', to: RECIPIENTS, received_keys: Object.keys(body || {}), results });
   } catch (error) {
     return Response.json({ error: error.message }, { status: 500 });
   }

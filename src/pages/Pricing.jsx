@@ -6,9 +6,10 @@ import { ArrowRight, Calendar, Check, Info, LifeBuoy } from "lucide-react";
 import SEO from "@/components/common/SEO";
 import { useDeclareHeaderSurface } from "@/lib/HeaderSurfaceContext";
 import {
-  PRICING_POSITIONING, TIERS, SUBSCRIPTION_INCLUDES,
+  PRICING_POSITIONING, TIERS, SUBSCRIPTION_INCLUDES, FOUNDER_PILOT,
   SUBSCRIPTION_EXCLUSION_STATEMENT, PRICING_NOTES,
 } from "@/lib/pricing";
+import { ADMIN_PACK } from "@/lib/resources";
 
 const DEMO = "/contact?type=demo";
 
@@ -22,7 +23,7 @@ export default function Pricing() {
     <>
       <SEO
         title="Pricing"
-        description="Kenvio platform pricing — Core £299, Growth £599, Business £999 per month + VAT, and Enterprise — talk to us. H&S support is quoted separately."
+        description="Kenvio platform pricing: standard packages from £149 a month, per organisation. Founder Pilot: £495 set-up, £395 a month. H&S support is quoted separately."
         path="/pricing"
       />
 
@@ -66,6 +67,11 @@ export default function Pricing() {
               Every tier is the same platform. What changes is the scale and complexity of the operation it is running.
               We will tell you which one fits before you commit to anything.
             </p>
+          </div>
+
+          <div className="mb-8 max-w-4xl mx-auto rounded-2xl border-2 border-teal/40 bg-white/8 p-6 text-center">
+            <h3 className="text-white font-black text-xl mb-2">{FOUNDER_PILOT.headline}</h3>
+            <p className="text-white/55 text-sm leading-relaxed">{FOUNDER_PILOT.detail}</p>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-5 items-start">
@@ -192,7 +198,7 @@ export default function Pricing() {
         <div className="relative max-w-3xl mx-auto px-6 lg:px-8 text-center">
           <h2 className="text-4xl md:text-5xl font-black text-white mb-6">See it on your own work.</h2>
           <p className="text-lg text-white/50 mb-10 max-w-xl mx-auto">
-            A 30-minute walkthrough against a job that looks like yours, and an honest answer on which tier fits.
+            A 20-minute walkthrough against a job that looks like yours, and an honest answer on which tier fits.
           </p>
           <Link to={DEMO}>
             <Button size="lg" className="bg-teal text-canvas hover:bg-teal/90 font-bold h-14 px-10 text-base rounded-2xl">
@@ -200,6 +206,14 @@ export default function Pricing() {
             </Button>
           </Link>
           <p className="text-white/35 text-sm mt-8">No obligation. No hard sell.</p>
+          {ADMIN_PACK.buyUrl && (
+            <p className="text-white/50 text-sm mt-6">
+              Not ready for software yet?{" "}
+              <Link to={ADMIN_PACK.path} className="text-teal font-semibold hover:underline">
+                Start with the {ADMIN_PACK.price} Construction Administration Pack
+              </Link>
+            </p>
+          )}
         </div>
       </section>
     </>

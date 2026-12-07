@@ -1,0 +1,39 @@
+# Kenvio
+
+> Kenvio is the operational control platform for UK contractors: projects, sites and jobs, people and competence, documents, approvals, permits, commercial control and health and safety controls in one connected system, with the evidence kept as the work is done. Lucy, the built-in assistant, helps people prepare drafts and see what needs attention; people review and approve.
+
+Kenvio is provided by Donna Sherriff, trading as Kenvio, in the United Kingdom. Contact: info@kenvio.co.uk.
+
+Kenvio holds and governs evidence. It does not certify compliance with PAS 2035, TrustMark, CDM 2015, funder schemes or any other standard.
+
+## Pages
+
+- [Home](https://kenvio.co.uk/): What Kenvio is and who it is for
+- [The Platform](https://kenvio.co.uk/platform): How projects, sites, jobs, people, documents and governed controls connect
+- [Solutions](https://kenvio.co.uk/solutions): Every capability, grouped by what it does
+- [Industries](https://kenvio.co.uk/industries): Social housing retrofit, M&E, principal contractors, facilities management, renewables and specialist subcontractors
+- [Pricing](https://kenvio.co.uk/pricing): Standard packages from £149 a month per organisation; Founder Pilot £495 set-up and £395 a month
+- [Optional H&S Support](https://kenvio.co.uk/hs-support): Hands-on health and safety support, scoped and quoted separately from the software
+- [How Implementation Works](https://kenvio.co.uk/case-studies): What implementing Kenvio involves
+- [Why Kenvio Exists](https://kenvio.co.uk/vision): The thinking behind Kenvio and Lucy
+- [Our Story](https://kenvio.co.uk/about): Who is behind Kenvio
+- [Resources](https://kenvio.co.uk/resources): Practical toolkits for UK contractors
+- [Construction Administration Pack](https://kenvio.co.uk/resources/construction-administration-pack): Excel registers, live dashboard and Word templates for RFIs, variations, dayworks, POs, subcontractors and expiry dates; £49 including applicable VAT, instant download via Payhip
+- [Book a Demo](https://kenvio.co.uk/contact?type=demo): Request a walkthrough or ask a question
+
+## Capabilities available today
+
+- Organisations, sites, projects and jobs in one structure; work raised as actions with an owner and a due date
+- Quotations, variations and each job's commercial control
+- Workforce competence: expected evidence per role, qualifications and licences, gaps surfaced for a competent person to confirm
+- Documents held against the organisation, site or job, with expiry dates and bulk import of existing records
+- Risk assessments, COSHH, method statements and RAMS, toolbox talks and emergency arrangements on one governed lifecycle (draft, review, approved, issued, closed or superseded)
+- Inspections and temporary works records
+- A central approvals queue with recorded decision reasons, and a governance overview of what is outstanding
+- Permits raised from templates and taken through issue, extension, suspension and hand-back
+
+## Legal
+
+- [Privacy Policy](https://kenvio.co.uk/privacy)
+- [Terms of Service](https://kenvio.co.uk/terms)
+- [Cookie Policy](https://kenvio.co.uk/cookie-policy)

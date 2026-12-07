@@ -8,10 +8,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script>
       // Batch 3 — resolve Day/Night before first paint (no FOUC), same
-      // approach as the Apex Clarity PLATFORM's own ThemeContext: read the
+      // approach as the Kenvio platform's own ThemeContext: read the
       // stored preference, fall back to prefers-color-scheme, set data-theme
       // on <html> synchronously. Own storage key — not shared with the
-      // platform's apex-theme key, and never tied to cookie consent.
+      // platform's theme key, and never tied to cookie consent.
       (function () {
         try {
           var stored = localStorage.getItem('apex-website-theme');
@@ -24,6 +24,31 @@
         } catch (e) {
           document.documentElement.setAttribute('data-theme', 'dark');
         }
+      })();
+    </script>
+    <script>
+      // Privacy guard: must run before the hosting server's injected scripts, which are
+      // added later in <head>. Base44 adds <meta name="base44-visitor-tracking" content="on">
+      // and an inline script that, in "on" mode, sets 30-day referral cookies before any
+      // consent; and <meta name="base44-analytics" content="on">, which lets the SDK store an
+      // analytics id. Kenvio runs no analytics (see the Privacy and Cookie policies), so as
+      // each tag is parsed, visitor tracking is set to wait for an analytics consent the site
+      // never asks for, and analytics is switched off. src/lib/analytics-off.js clears any
+      // leftovers once the page has loaded.
+      (function () {
+        try {
+          function fix(el) {
+            if (!el || el.tagName !== 'META') return;
+            if (el.name === 'base44-visitor-tracking') el.setAttribute('content', 'consent');
+            if (el.name === 'base44-analytics') el.setAttribute('content', 'off');
+          }
+          new MutationObserver(function (records) {
+            for (var i = 0; i < records.length; i++) {
+              var added = records[i].addedNodes;
+              for (var j = 0; j < added.length; j++) fix(added[j]);
+            }
+          }).observe(document.documentElement, { childList: true, subtree: true });
+        } catch (e) {}
       })();
     </script>
     <title>Kenvio | The Operational Control Platform for UK Contractors</title>

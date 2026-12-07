@@ -1,0 +1,378 @@
+<div class="backdrop" aria-hidden="true"></div>
+<header class="topbar">
+  <img src="/concept-d/wordmark-dark.png" alt="Kenvio">
+  <button class="hear" id="hear" type="button" aria-pressed="false" aria-label="Hear Lucy" hidden><i data-lucide="volume-x"></i><span>Hear Lucy</span></button>
+  <button class="btn demo" data-open="demo">Book a demo</button>
+</header>
+
+<div class="app">
+  <section class="home" id="home" aria-label="Lucy">
+    <h1 class="vis">Kenvio: the operational control platform for UK contractors. One connected business, from the first enquiry to final account.</h1>
+    <div class="orb" id="orb"><div class="halo"></div><video src="/concept-d/lucy-idle.mp4" autoplay muted loop playsinline disablepictureinpicture></video></div>
+    <div class="bubble" id="bubble" aria-live="polite"><span class="who">LUCY <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span><span class="say-wrap"><span class="sizer" id="ghost" aria-hidden="true"></span><span><span id="greet"></span><span class="caret"></span></span></span></div>
+    <div class="tourcta"><button class="btn" id="tourgo"><i data-lucide="play"></i>Show me round</button><button class="btn ghost" data-ask><i data-lucide="message-circle"></i>Ask Lucy</button></div>
+    <form class="ask" id="homeask" autocomplete="off"><input id="homeq" placeholder="Ask me anything about Kenvio…" aria-label="Ask Lucy"><button aria-label="Ask"><i data-lucide="arrow-up"></i></button></form>
+
+    <div class="pulse" id="pulse" aria-label="Northgate demo figures">
+      <div><b data-n="6">0</b><span>live projects</span></div>
+      <div><b data-n="11">0</b><span>active jobs</span></div>
+      <div data-needs="r14"><b data-n="6">0</b><span>enquiries &amp; tenders</span></div><div data-until="r14"><b data-n="4">0</b><span>quotations accepted</span></div>
+      <div><b data-n="179560" data-p="£">£0</b><span>invoices due</span></div>
+    </div>
+    <div class="pulse-note">Northgate, Kenvio's fictional demo company</div>
+
+    <div class="label">Tell me who you are</div>
+    <div class="chips" id="roles">
+      <button class="chip" data-role="owner">Owner or director</button>
+      <button class="chip" data-role="ops">Operations</button>
+      <button class="chip" data-role="commercial">Commercial</button>
+      <button class="chip" data-role="pm">Project manager</button>
+      <button class="chip" data-role="site">Site manager</button>
+      <button class="chip" data-role="hs">Health &amp; safety</button>
+    </div>
+
+    <div class="label">Where to?</div>
+    <div class="tiles" id="tiles">
+      <button class="tile big feature" data-open="journey"><span class="ic"><i data-lucide="route"></i></span><div><b>Enquiry to final account</b><br><span>The whole business, connected</span></div><em class="rec">FOR YOU</em></button>
+      <div class="pillars">
+        <button class="tile" data-open="commercial"><span class="ic"><i data-lucide="pound-sterling"></i></span><b>Commercial</b><em class="rec">FOR YOU</em></button>
+        <button class="tile" data-open="operations"><span class="ic"><i data-lucide="hard-hat"></i></span><b>Operations</b><em class="rec">FOR YOU</em></button>
+        <button class="tile" data-open="safety"><span class="ic"><i data-lucide="shield-check"></i></span><b>Health &amp; safety</b><em class="rec">FOR YOU</em></button>
+      </div>
+      <button class="media" data-open="demos" aria-label="See real Kenvio screens"><span class="t"><i class="pl"><i data-lucide="play"></i></i><span><b>Watch &amp; see</b><small>Real Kenvio screens</small></span></span></button>
+      <button class="tile" data-open="how"><span class="ic"><i data-lucide="sparkle"></i></span><b>Why Kenvio</b><span>From chaos to confidence</span><em class="rec">FOR YOU</em></button>
+      <button class="tile" data-open="benefits"><span class="ic"><i data-lucide="eye"></i></span><b>What you'll see</b><span>By role</span><em class="rec">FOR YOU</em></button>
+      <button class="tile" data-open="sectors"><span class="ic"><i data-lucide="building-2"></i></span><b>Your sector</b><span>Six sector journeys</span><em class="rec">FOR YOU</em></button>
+      <button class="tile" data-open="lucy"><span class="ic"><i data-lucide="sparkles"></i></span><b>Meet Lucy</b><span>What I do, and don't</span><em class="rec">FOR YOU</em></button>
+      <button class="tile" data-open="platform"><span class="ic"><i data-lucide="layout-grid"></i></span><b>The platform</b><span>Every module</span><em class="rec">FOR YOU</em></button>
+      <button class="tile" data-open="tier"><span class="ic"><i data-lucide="sliders-horizontal"></i></span><b>Find your tier</b><span>Three quick questions</span><em class="rec">FOR YOU</em></button>
+      <button class="tile big cta" data-open="demo"><span class="ic"><i data-lucide="calendar-check"></i></span><div><b>Book a 20-minute demo</b><br><span>On a business like yours</span></div></button>
+    </div>
+    <nav class="sitelinks" aria-label="Kenvio website">
+      <div class="label">More from Kenvio</div>
+      <div class="sl-main"><a href="/platform">Platform</a><a href="/pricing">Pricing</a><a href="/hs-support">H&amp;S support</a><a href="/about">About</a><a href="/contact">Contact</a></div>
+      <div class="sl-legal"><a href="mailto:info@kenvio.co.uk">info@kenvio.co.uk</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="/cookie-policy">Cookies</a></div>
+    </nav>
+  </section>
+
+  <main class="pane" id="pane">
+
+    <section class="screen" data-screen="how" data-say="Most contractors aren't short of information. <b>It's just in too many places.</b>">
+      <div class="inner">
+        <h2>Why Kenvio</h2>
+        <div class="arc" id="arc"></div>
+        <div class="arcnames" id="arcnames"></div>
+        <div class="beat" data-beat="Chaos">
+          <div class="hero-img" style="background-image:url(/concept-d/s01.jpg)"><h3>Your business runs on <em>a dozen disconnected places.</em></h3></div>
+          <div class="mess"><span style="--r:-1deg">Spreadsheets</span><span style="--r:1deg">Email chains</span><span style="--r:-2deg">WhatsApp groups</span><span style="--r:1.5deg">Paperwork</span><span style="--r:-1deg">Software that doesn't talk</span><span style="--r:2deg">Somebody's memory</span></div>
+          <p class="lede">The work gets done, but nobody sees the whole picture: which quotes are waiting on a decision, which projects need attention, what you're owed, what's waiting for a decision.</p>
+        </div>
+        <div class="beat" data-beat="Connection">
+          <div class="hero-img" style="background-image:url(/concept-d/s07.jpg)"><h3>Kenvio connects it. <em>One connected business.</em></h3></div>
+          <p class="lede" data-needs="r14">Enquiries, surveys, estimates, quotations and tenders, through mobilisation and delivery, to handover and final account, in one system where every record knows the work it belongs to.</p><p class="lede" data-until="r14">Quotations, projects, sites and jobs, people, documents, health and safety and each job's commercial control, through delivery to handover and final account, in one system where every record knows the work it belongs to.</p>
+        </div>
+        <div class="beat" data-beat="Visibility">
+          <div data-needs="r14 dashboard"><div class="shot" data-zoom="/concept-d/dashboard.jpg" data-zoom-title="Business overview · Northgate demo"><div class="b"><span style="background:#E5867A"></span><span style="background:#E8C26A"></span><span style="background:#8CC79A"></span></div><img src="/concept-d/dashboard.jpg" alt="The real Kenvio business overview"><span class="zoom-hint"><i data-lucide="maximize-2"></i>Expand</span></div>
+          <p class="lede">Pipeline, quotations and live projects on one screen. The real Kenvio business overview, from the Northgate demo.</p></div><div data-until="r14 dashboard"><div class="shot" data-zoom="/demo/home.webp" data-zoom-title="Home · Northgate demo"><div class="b"><span style="background:#E5867A"></span><span style="background:#E8C26A"></span><span style="background:#8CC79A"></span></div><img src="/demo/home.webp" alt="The real Kenvio home screen" loading="lazy"><span class="zoom-hint"><i data-lucide="maximize-2"></i>Expand</span></div>
+          <p class="lede">Overdue actions, people, documents, approvals and H&amp;S on one screen, with Lucy's briefing on top. The real Kenvio home, from the Northgate demo.</p></div>
+        </div>
+        <div class="beat" data-beat="Control">
+          <div class="hero-img" style="background-image:url(/concept-d/s11.jpg)"><h3>See what needs attention. <em>Act on it.</em></h3></div>
+          <div class="list">
+            <div class="row"><span class="ic"><i data-lucide="sunrise"></i></span><div><b>Lucy's Brief</b><span>What needs you today.</span></div></div>
+            <div class="row" data-needs="dashboard"><span class="ic"><i data-lucide="layout-grid"></i></span><div><b>Control Room</b><span>Every project, worst first.</span></div></div>
+            <div class="row" data-needs="dashboard"><span class="ic"><i data-lucide="calendar-range"></i></span><div><b>Connected Timeline</b><span>A project's connected weeks.</span></div></div>
+            <div class="row" data-until="dashboard"><span class="ic"><i data-lucide="triangle-alert"></i></span><div><b>Projects needing attention</b><span>Flagged on the business overview.</span></div></div>
+            <div class="row" data-until="dashboard"><span class="ic"><i data-lucide="list-checks"></i></span><div><b>Actions with owners</b><span>Due dates, and what's overdue.</span></div></div>
+          </div>
+        </div>
+        <div class="beat" data-beat="Confidence">
+          <div class="hero-img" style="background-image:url(/concept-d/s10.jpg)"><h3>Finally, you can see what's happening <em>across your entire business.</em></h3></div>
+          <p class="lede">Decisions made on what's actually happening, with people in control and the record kept as the work gets done.</p>
+        </div>
+        <div class="next"><button class="btn" id="arcnext">Next <i data-lucide="arrow-right"></i></button><button class="btn ghost" data-open="journey">See the whole journey</button></div>
+      </div>
+    </section>
+
+    <section class="screen" data-screen="journey" data-say="From the first enquiry to final account. <b>Tap any stage.</b>">
+      <div class="inner">
+        <h2>One connected journey</h2>
+        <p class="lede">Every stage of the business in one system, as seen in the Northgate demo.</p>
+        <div id="journey"></div>
+      </div>
+    </section>
+
+    <section class="screen" data-screen="commercial" data-say="Winning work starts long before the contract. <b>Here's the whole commercial picture.</b>">
+      <div class="inner">
+        <h2>Commercial</h2>
+        <p class="lede" data-needs="r14">From the first enquiry to final account: surveys, estimating, quotations and tenders in one pipeline, then what's won and what you're owed.</p><p class="lede" data-until="r14">Quotations tracked to a decision, then each job's commercial control: variations, orders, supplier invoices, payment applications and forecast margin, through to final account.</p>
+        <div class="stat pillar-stat" id="com-stat" data-needs="r14"><div><b>6</b><span>open enquiries and tenders</span></div><div><b>4</b><span>quotations accepted</span></div><div><b>£179,560</b><span>invoices outstanding</span></div></div>
+        <div class="stat pillar-stat" id="com-stat" data-until="r14"><div><b>1</b><span>quotation awaiting a decision</span></div><div><b>4</b><span>quotations accepted</span></div><div><b>£179,560</b><span>invoices outstanding</span></div></div>
+        <div data-needs="r14"><div class="h3">Win work</div>
+        <div class="pipe" id="pipe" aria-label="Northgate pipeline by stage">
+          <div><b>1</b><span>Enquiry</span></div><div><b>1</b><span>Qualification</span></div><div><b>1</b><span>Survey</span></div><div><b>1</b><span>Estimating</span></div><div><b>1</b><span>Quotation</span></div><div><b>1</b><span>Negotiation</span></div>
+        </div>
+        <div class="g3" id="win-rows">
+          <div class="row"><span class="ic"><i data-lucide="clipboard-list"></i></span><div><b>Enquiries</b><span>Logged, qualified and followed up, with follow-ups due surfaced by date.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="ruler"></i></span><div><b>Surveys</b><span>A stage of the same pipeline, linked to the enquiry it came from.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="calculator"></i></span><div><b>Estimating</b><span>Estimates sit in the pipeline alongside everything else that's live.</span></div></div>
+        </div></div>
+        <div class="h3">Quotations</div>
+        <div id="quotes"><div class="stat"><div><b>1</b><span>awaiting a client decision</span></div><div><b>3</b><span>in draft</span></div><div><b>4</b><span>accepted</span></div></div>
+        <div class="row"><span class="ic"><i data-lucide="timer"></i></span><div><b>Validity watched</b><span>Quotations whose validity ends within 7 days, or has ended, are flagged.</span></div></div></div>
+        <div class="h3">Job commercial control</div>
+        <div class="g2" id="job-commercial">
+          <div class="row"><span class="ic"><i data-lucide="file-diff"></i></span><div><b>Variations</b><span>Raised against the job, with those awaiting approval in view.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="shopping-cart"></i></span><div><b>Orders and supplier invoices</b><span>Purchase orders and the supplier invoices against them, job by job.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="banknote"></i></span><div><b>Payment applications</b><span>Applications for payment recorded against the job.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="trending-up"></i></span><div><b>Budget and forecast margin</b><span>Budget, committed and actual cost, and the forecast margin.</span></div></div>
+        </div>
+        <div data-needs="r14"><div class="h3">Tenders</div>
+        <div class="g2" id="tenders">
+          <div class="row"><span class="ic"><i data-lucide="calendar-clock"></i></span><div><b>Tenders due in 14 days</b><span>Deadlines in view before they're urgent.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="send"></i></span><div><b>Submitted, awaiting outcome</b><span>Tracked, with a nudge when a tender's stage needs updating.</span></div></div>
+        </div></div>
+        <div class="h3">Won, delivered, closed out</div>
+        <div class="g2" id="invoices">
+          <div class="row"><span class="ic"><i data-lucide="receipt-pound-sterling"></i></span><div><b>Invoices outstanding</b><span>4 outstanding on Northgate, £179,560 in total, in view on the business overview.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="flag"></i></span><div><b>Close-out to final account</b><span>Projects move from delivery (award to handover) into close-out, final account to closure.</span></div></div>
+        </div>
+        <div class="shot" data-needs="r14 dashboard" style="margin-top:18px" data-zoom="/concept-d/dashboard.jpg" data-zoom-title="Business overview · Northgate demo"><div class="b"><span style="background:#E5867A"></span><span style="background:#E8C26A"></span><span style="background:#8CC79A"></span></div><img src="/concept-d/dashboard.jpg" alt="Enquiries, quotations and live projects on the Kenvio dashboard" loading="lazy"><span class="zoom-hint"><i data-lucide="maximize-2"></i>Expand</span></div>
+        <p class="foot">Figures from Northgate, Kenvio's fictional demo company, as captured on 1 December 2026.</p>
+        <div class="next"><button class="btn" data-open="operations">Then delivering it <i data-lucide="arrow-right"></i></button></div>
+      </div>
+    </section>
+
+    <section class="screen" data-screen="operations" data-say="Once it's won, it has to be delivered. <b>Every project, worst first.</b>">
+      <div class="inner">
+        <h2>Operations</h2>
+        <p class="lede">Projects, sites and jobs, the programme, people and paperwork, run through actions with owners and due dates.</p>
+        <div class="stat pillar-stat" id="ops-stat"><div><b>6</b><span>live projects, of 8</span></div><div><b>11</b><span>active jobs</span></div><div><b>7</b><span>projects needing attention</span></div></div>
+        <div class="hs-group" id="ops-control"><h3>Control &amp; visibility</h3><div class="g3">
+          <div class="row" data-needs="dashboard"><span class="ic"><i data-lucide="layout-grid"></i></span><div><b>Control Room</b><span>Every project, worst first.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="sunrise"></i></span><div><b>Lucy's Brief</b><span>What needs you today.</span></div></div>
+          <div class="row" data-needs="dashboard"><span class="ic"><i data-lucide="calendar-range"></i></span><div><b>Connected Timeline</b><span>A project's connected weeks.</span></div></div>
+          <div class="row" data-until="dashboard"><span class="ic"><i data-lucide="eye"></i></span><div><b>Business overview</b><span>Quotations, live projects and what's outstanding, on one screen.</span></div></div>
+          <div class="row" data-until="dashboard"><span class="ic"><i data-lucide="triangle-alert"></i></span><div><b>Projects needing attention</b><span>Flagged, so problems surface early.</span></div></div>
+        </div></div>
+        <div class="hs-group" id="ops-programme"><h3>Projects &amp; programme</h3><div class="g2">
+          <div class="row"><span class="ic"><i data-lucide="map-pin"></i></span><div><b>Organisations, sites, projects and jobs</b><span>One structure, so every record knows the work it belongs to.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="chart-gantt"></i></span><div><b>Programme of works</b><span>17% complete on Northgate (5 of 30 tasks), with schedules alongside.</span></div></div>
+          <div class="row" data-until="r14"><span class="ic"><i data-lucide="pound-sterling"></i></span><div><b>Commercial control by job</b><span>Variations, orders and forecast margin, job by job.</span></div></div>
+          <div class="row" data-needs="r14"><span class="ic"><i data-lucide="rocket"></i></span><div><b>Mobilisation plans</b><span>From award to start on site, with overdue items flagged.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="list-checks"></i></span><div><b>Actions with owners</b><span>Owners, due dates and one view of what's outstanding.</span></div></div>
+        </div></div>
+        <div class="hs-group" id="ops-people"><h3>People &amp; paperwork</h3><div class="g2">
+          <div class="row"><span class="ic"><i data-lucide="badge-check"></i></span><div><b>Workforce and competence</b><span>Who's qualified to do what, today, with inductions held in the platform.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="folder-open"></i></span><div><b>Documents, drawings and RFIs</b><span>Held against the site or job, with an approvals queue and bulk import.</span></div></div>
+        </div></div>
+        <div class="next"><button class="btn" data-open="safety">And keeping it safe <i data-lucide="arrow-right"></i></button></div>
+      </div>
+    </section>
+
+    <section class="screen" data-screen="benefits" data-say="Different people need different views. <b>Here's what yours looks like.</b>">
+      <div class="inner">
+        <h2>What you'll see</h2>
+        <p class="lede">The same connected business, seen through your role.</p>
+        <div class="tabs" id="btabs">
+          <button class="chip on" data-p="owner">Owners &amp; directors</button><button class="chip" data-p="ops">Operations</button><button class="chip" data-p="commercial">Commercial</button><button class="chip" data-p="pm">Project managers</button><button class="chip" data-p="site">Site managers</button><button class="chip" data-p="hs">H&amp;S professionals</button>
+        </div>
+        <div class="panel on" data-p="owner">
+          <div class="stat"><div data-needs="r14"><b>6</b><span>open enquiries and tenders</span></div><div data-until="r14"><b>4</b><span>quotations accepted</span></div><div><b>6</b><span>live projects, of 8</span></div><div><b>£179,560</b><span>invoices outstanding</span></div></div>
+          <div class="list"><div class="row"><span class="ic"><i data-lucide="eye"></i></span><div><b>The whole business on one screen</b><span data-needs="r14">Pipeline, quotations, live projects, programme, commercial and safety side by side.</span><span data-until="r14">Quotations, live projects, programme, commercial and safety side by side.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="triangle-alert"></i></span><div><b>Problems surfaced, not reported late</b><span>Projects needing attention, overdue actions and safety holds, in one place.</span></div></div></div>
+        </div>
+        <div class="panel" data-p="ops">
+          <div class="stat"><div><b>11</b><span>active jobs</span></div><div><b>17%</b><span>programme complete (5 of 30 tasks)</span></div><div data-needs="r14"><b>1</b><span>mobilisation plan in progress</span></div><div data-until="r14"><b>3</b><span>actions overdue</span></div></div>
+          <div class="list"><div class="row" data-needs="dashboard"><span class="ic"><i data-lucide="layout-grid"></i></span><div><b>Control Room</b><span>Every project, worst first.</span></div></div><div class="row" data-until="dashboard"><span class="ic"><i data-lucide="triangle-alert"></i></span><div><b>Projects needing attention</b><span>Flagged on the business overview.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="list-checks"></i></span><div><b>Actions with owners</b><span>Owners, due dates and one view of what's outstanding.</span></div></div></div>
+        </div>
+        <div class="panel" data-p="commercial">
+          <div class="stat"><div><b>1</b><span>quotation awaiting a decision</span></div><div><b>4</b><span>quotations accepted</span></div><div><b>4</b><span>invoices outstanding</span></div></div>
+          <div class="list"><div class="row" data-needs="r14"><span class="ic"><i data-lucide="file-spreadsheet"></i></span><div><b>Pipeline to final account</b><span>From enquiry and estimating, through award, to close-out and final account.</span></div></div><div class="row" data-until="r14"><span class="ic"><i data-lucide="file-spreadsheet"></i></span><div><b>Quotation to final account</b><span>Quotations, then variations, orders, payment applications and forecast margin on every job, to final account.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="pound-sterling"></i></span><div><b>Commercial visibility</b><span>What's quoted, what's won and what's outstanding, from the same live records.</span></div></div></div>
+        </div>
+        <div class="panel" data-p="pm">
+          <div class="stat"><div><b>7</b><span>projects needing attention</span></div><div><b>24</b><span>open safety actions</span></div><div data-needs="r14"><b>1</b><span>follow-up due</span></div><div data-until="r14"><b>3</b><span>actions overdue</span></div></div>
+          <div class="list"><div class="row" data-needs="dashboard"><span class="ic"><i data-lucide="calendar-range"></i></span><div><b>Connected Timeline</b><span>A project's connected weeks.</span></div></div><div class="row" data-until="dashboard"><span class="ic"><i data-lucide="chart-gantt"></i></span><div><b>Programme of works</b><span>How far through you are, task by task.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="sunrise"></i></span><div><b>Lucy's Brief</b><span>What needs you today.</span></div></div></div>
+        </div>
+        <div class="panel" data-p="site">
+          <div class="stat"><div><b>11</b><span>active jobs</span></div><div><b>3</b><span>actions overdue</span></div><div><b>2</b><span>safety holds in force</span></div></div>
+          <div class="list"><div class="row"><span class="ic"><i data-lucide="list-checks"></i></span><div><b>Today's work, owned</b><span>Actions with owners and due dates, and what's overdue, the moment you log in.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="users"></i></span><div><b>People on site</b><span>Inductions, toolbox talks with attendance, and permits handed back with their completion state.</span></div></div></div>
+        </div>
+        <div class="panel" data-p="hs">
+          <div class="stat"><div><b>2</b><span>safety holds in force</span></div><div><b>24</b><span>open safety actions</span></div><div data-needs="dashboard"><b>6</b><span>safety reviews overdue</span></div><div data-until="dashboard"><b>3</b><span>actions overdue</span></div></div>
+          <div class="list"><div class="row"><span class="ic"><i data-lucide="library"></i></span><div><b>Governed controls</b><span>Risk assessments and COSHH from a reusable hazard library, method statements and RAMS packs.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="history"></i></span><div><b>Assurance you can show</b><span>An approvals queue with reasons, review history on governed records, and a governance overview.</span></div></div></div>
+        </div>
+        <p class="foot">Figures from Northgate, Kenvio's fictional demo company.</p>
+      </div>
+    </section>
+
+    <section class="screen" data-screen="demos" data-say="Here's the real thing. <b>Tap any screen to see it full size.</b>">
+      <div class="inner">
+        <h2>Watch &amp; see</h2>
+        <p class="lede">Real Kenvio screens from the Northgate demo. Never mock-ups.</p>
+        <div id="kd-film"></div>
+        <div class="h3">Real screens</div>
+        <div class="g2" data-until="r14 dashboard">
+          <div><div class="shot" data-zoom="/demo/home.webp" data-zoom-title="Home · Northgate demo"><div class="b"><span style="background:#E5867A"></span><span style="background:#E8C26A"></span><span style="background:#8CC79A"></span></div><img src="/demo/home.webp" alt="Kenvio home" loading="lazy"><span class="zoom-hint"><i data-lucide="maximize-2"></i>Expand</span></div><div class="cap">Home: overdue actions, people, documents, approvals and H&amp;S, the moment you log in.</div></div>
+          <div><div class="shot" data-zoom="/demo/health-safety.webp" data-zoom-title="Health &amp; safety · Northgate demo"><div class="b"><span style="background:#E5867A"></span><span style="background:#E8C26A"></span><span style="background:#8CC79A"></span></div><img src="/demo/health-safety.webp" alt="Kenvio health and safety" loading="lazy"><span class="zoom-hint"><i data-lucide="maximize-2"></i>Expand</span></div><div class="cap">Health &amp; safety: risk, permits, toolbox talks, competence, COSHH and emergency arrangements.</div></div>
+          <div><div class="shot" data-zoom="/demo/projects.webp" data-zoom-title="Projects · Northgate demo"><div class="b"><span style="background:#E5867A"></span><span style="background:#E8C26A"></span><span style="background:#8CC79A"></span></div><img src="/demo/projects.webp" alt="Kenvio projects" loading="lazy"><span class="zoom-hint"><i data-lucide="maximize-2"></i>Expand</span></div><div class="cap">Projects: work scoped against organisations and sites.</div></div>
+          <div><div class="shot" data-zoom="/demo/organisations.webp" data-zoom-title="Organisations · Northgate demo"><div class="b"><span style="background:#E5867A"></span><span style="background:#E8C26A"></span><span style="background:#8CC79A"></span></div><img src="/demo/organisations.webp" alt="Kenvio organisations" loading="lazy"><span class="zoom-hint"><i data-lucide="maximize-2"></i>Expand</span></div><div class="cap">Organisations and sites: one structure for every record.</div></div>
+        </div>
+        <div class="g2" data-needs="r14 dashboard">
+          <div><div class="shot" data-zoom="/concept-d/dashboard.jpg" data-zoom-title="Business overview · Northgate demo"><div class="b"><span style="background:#E5867A"></span><span style="background:#E8C26A"></span><span style="background:#8CC79A"></span></div><img src="/concept-d/dashboard.jpg" alt="Kenvio business overview" loading="lazy"><span class="zoom-hint"><i data-lucide="maximize-2"></i>Expand</span></div><div class="cap">Business overview: pipeline, quotations, live projects.</div></div>
+          <div><div class="shot" data-zoom="/concept-d/home-hero.jpg" data-zoom-title="Home · Northgate demo"><div class="b"><span style="background:#E5867A"></span><span style="background:#E8C26A"></span><span style="background:#8CC79A"></span></div><img src="/concept-d/home-hero.jpg" alt="Kenvio home" loading="lazy"><span class="zoom-hint"><i data-lucide="maximize-2"></i>Expand</span></div><div class="cap">Home: safety holds, overdue actions and reviews, the moment you log in.</div></div>
+        </div>
+        <div id="kd-recordings"></div>
+      </div>
+    </section>
+
+    <section class="screen" data-screen="platform" data-say="Every module talks to every other one. <b>That's the point.</b>">
+      <div class="inner">
+        <h2>The platform</h2>
+        <p class="lede">The modules in the Kenvio app. Health and safety is one of them, governed the same way as the rest.</p>
+        <div class="g2">
+          <div class="mod"><div class="ph" style="background-image:url(/concept-d/s08.jpg)"></div><div class="tx"><b>Operations</b><span>Organisations, sites, projects, jobs and actions in one structure.</span></div></div>
+          <div class="mod"><div class="ph" style="background-image:url(/concept-d/s02.jpg)"></div><div class="tx"><b>Commercial</b><span data-needs="r14">Enquiries, estimating, quotations and tenders through to invoices.</span><span data-until="r14">Quotations, variations, orders, supplier invoices and payment applications, through to final account.</span></div></div>
+          <div class="mod"><div class="ph" style="background-image:url(/concept-d/s09.jpg)"></div><div class="tx"><b>Programme &amp; Schedule</b><span data-needs="r14">Programme of works, schedules and mobilisation plans.</span><span data-until="r14">Programme of works and schedules, with % complete.</span></div></div>
+          <div class="mod"><div class="ph" style="background-image:url(/concept-d/s12.jpg)"></div><div class="tx"><b>People</b><span>Workforce, competence and inductions, with gaps surfaced.</span></div></div>
+          <div class="mod"><div class="ph" style="background-image:url(/concept-d/s04.jpg)"></div><div class="tx"><b>Documents</b><span>Documents, drawings and RFIs, approvals and bulk import.</span></div></div>
+          <div class="mod"><div class="ph" style="background-image:url(/concept-d/s05.jpg)"></div><div class="tx"><b>Site &amp; Field</b><span>Field working and assets, held against the site or job.</span></div></div>
+          <div class="mod"><div class="ph" style="background-image:url(/concept-d/s03.jpg)"></div><div class="tx"><b>Health &amp; Safety</b><span>Risk, RAMS, permits, COSHH, inspections, temporary works, toolbox talks and emergency arrangements.</span></div></div>
+          <div class="mod"><div class="ph" style="background-image:url(/concept-d/s11.jpg)"></div><div class="tx"><b>Reports</b><span>The business in numbers, from the same live records.</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="screen" data-screen="safety" data-say="Health and safety isn't the whole story. <b>But look closer and it goes deep.</b>">
+      <div class="inner">
+        <h2>Health &amp; safety</h2>
+        <p class="lede">Risk, method, permits, people and assurance, governed on the same lifecycle as everything else.</p>
+        <div class="stat pillar-stat" id="hs-stat"><div><b>2</b><span>safety holds in force</span></div><div><b>24</b><span>open safety actions</span></div><div data-needs="dashboard"><b>6</b><span>safety reviews overdue</span></div><div data-until="dashboard"><b>3</b><span>actions overdue</span></div></div>
+        <p class="foot" style="margin-top:-6px">As shown on the Northgate demo.</p>
+        <div class="hs-group" id="hs-risk"><h3>Risk &amp; method</h3><div class="g2">
+          <div class="row"><span class="ic"><i data-lucide="library"></i></span><div><b>Risk assessments and COSHH</b><span>Built from a reusable hazard library.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="file-stack"></i></span><div><b>Method statements and RAMS packs</b><span>With Lucy's help on first drafts.</span></div></div>
+        </div></div>
+        <div class="hs-group" id="hs-permits"><h3>Control of work</h3><div class="g2">
+          <div class="row"><span class="ic"><i data-lucide="file-key"></i></span><div><b>Permits and permit templates</b><span>Issue, extend, suspend, and hand-back with completion state.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="octagon-pause"></i></span><div><b>Safety holds</b><span>Formal holds in force, visible from Home and Lucy's Brief.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="clipboard-check"></i></span><div><b>Inspections</b><span>Recorded against the site or job, raising actions with owners.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="construction"></i></span><div><b>Temporary works</b><span>Held against the job, alongside the rest of its safety records.</span></div></div>
+        </div></div>
+        <div class="hs-group" id="hs-people"><h3>People</h3><div class="g2">
+          <div class="row"><span class="ic"><i data-lucide="badge-check"></i></span><div><b>Competence and evidence</b><span>Requirements and records with expiry dates, so you know who's qualified, today.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="users"></i></span><div><b>Toolbox talks and inductions</b><span>Talks with attendance, and inductions held against the site.</span></div></div>
+        </div></div>
+        <div class="hs-group" id="hs-assure"><h3>Emergency &amp; assurance</h3><div class="g2">
+          <div class="row"><span class="ic"><i data-lucide="siren"></i></span><div><b>Emergency arrangements</b><span>Muster, first aid, fire and rescue, with review and test dates tracked.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="history"></i></span><div><b>Approvals and history</b><span>An approvals queue with recorded reasons, and who drafted, reviewed and approved each record.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="file-check-2"></i></span><div><b>Documents</b><span>Held against the site or job, with expiry dates.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="gauge"></i></span><div><b>Governance overview</b><span>Everything outstanding across the business in one view.</span></div></div>
+        </div></div>
+        <div class="row" style="margin-top:22px;border-color:rgba(224,128,58,.4)"><span class="ic" style="background:rgba(224,128,58,.14);color:var(--amber)"><i data-lucide="scale"></i></span><div><b>People approve. Always.</b><span>Kenvio holds and governs the evidence; it doesn't certify compliance or transfer legal duties. Lucy drafts; a competent person reviews and approves. Hands-on H&amp;S support is available separately.</span></div></div>
+      </div>
+    </section>
+
+    <section class="screen" data-screen="lucy" data-say="I connect what's happening and tell you what needs attention. <b>You stay in control.</b>">
+      <div class="inner">
+        <h2>Meet Lucy</h2>
+        <p class="lede">Kenvio's intelligent assistant. In the platform, Lucy connects the information across your business and helps people see what needs attention, what's outstanding and where decisions are needed.</p>
+        <div class="g2">
+          <div class="row"><span class="ic"><i data-lucide="sunrise"></i></span><div><b>Briefs you</b><span>On what needs you today, the moment you log in.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="pen-line"></i></span><div><b>Gets first drafts down</b><span>Risk assessments, method statements and RAMS, from your hazard library.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="hand"></i></span><div><b>Never decides for you</b><span>She doesn't approve, certify or sign anything off.</span></div></div>
+          <div class="row" data-needs="voice"><span class="ic"><i data-lucide="volume-2"></i></span><div><b>One voice across Kenvio</b><span>Switch on "Hear Lucy" at the top to hear her as you go.</span></div></div><div class="row" data-until="voice"><span class="ic"><i data-lucide="smartphone"></i></span><div><b>On site, too</b><span>Lucy's Brief opens the Kenvio mobile home.</span></div></div>
+        </div>
+        <p class="foot">On this website, Lucy is a guide that answers from approved Kenvio information. She isn't connected to the platform.</p>
+        <div class="next"><button class="btn" data-ask>Ask Lucy a question <i data-lucide="message-circle"></i></button></div>
+      </div>
+    </section>
+
+    <section class="screen" data-screen="sectors" data-say="Pick the work you do and <b>I'll show you how it connects.</b>">
+      <div class="inner">
+        <h2>Your sector</h2>
+        <p class="lede">For contractors running many jobs, teams and subcontractors at once.</p>
+        <div class="secs" id="secs"></div>
+      </div>
+    </section>
+
+    <section class="screen" data-screen="tier" data-say="Three quick questions <b>and I'll point you at the right tier.</b>">
+      <div class="inner">
+        <h2>Find your tier</h2>
+        <p class="lede">Every tier is the same platform. What changes is the size of your operation.</p>
+        <div class="q"><b>How many live projects at once?</b><div class="chips" data-q="0"><button class="chip" data-v="0">One or a few</button><button class="chip" data-v="1">Several, across sites</button><button class="chip" data-v="2">Many, across teams</button><button class="chip" data-v="3">Several companies or regions</button></div></div>
+        <div class="q"><b>How do reviews and approvals work?</b><div class="chips" data-q="1"><button class="chip" data-v="0">One person does most of it</button><button class="chip" data-v="1">Author, reviewer and approver</button><button class="chip" data-v="2">Formal, across several teams</button></div></div>
+        <div class="q"><b>How often are you asked for evidence?</b><div class="chips" data-q="2"><button class="chip" data-v="0">Now and then</button><button class="chip" data-v="1">Regular client or framework requests</button><button class="chip" data-v="2">Audits and accreditation are routine</button></div></div>
+        <div class="result" id="tierres"></div>
+        <div class="tiers" id="tiers">
+          <div class="tier" data-t="core"><em class="tr">LUCY SUGGESTS</em><span class="tn">Core</span><span class="tw">Smaller contractors</span><b><small>From </small>£149<small>/month</small></b><p>A single operation or a few live projects, coming off spreadsheets and shared drives.</p></div>
+          <div class="tier" data-t="growth"><em class="tr">LUCY SUGGESTS</em><span class="tn">Growth</span><span class="tw">Growing contractors</span><b><small>Priced in your demo</small></b><p>Several projects and sites at once, run through actions and jobs.</p></div>
+          <div class="tier" data-t="business"><em class="tr">LUCY SUGGESTS</em><span class="tn">Business</span><span class="tw">Established contractors</span><b><small>Priced in your demo</small></b><p>Several teams, a supply chain and regular external scrutiny.</p></div>
+          <div class="tier" data-t="enterprise"><em class="tr">LUCY SUGGESTS</em><span class="tn">Enterprise</span><span class="tw">Multi-company or complex</span><b>Talk to us</b><p>Multiple entities, divisions or regions, scoped to you.</p></div>
+        </div>
+        <div class="row" style="margin-top:16px"><span class="ic"><i data-lucide="sparkles"></i></span><div><b>Founder Pilot: £495 set-up, £395 a month</b><span>A 90-day pilot for founding companies. Standard packages from £149 a month.</span></div></div>
+        <p class="foot">Lucy's suggestion is a starting point: Kenvio confirms the right package with you. The whole platform is on every package, Lucy included. H&amp;S support and consultancy are separate.</p>
+        <div class="next"><button class="btn" data-open="demo">Confirm your tier in a 20-minute demo <i data-lucide="arrow-right"></i></button></div>
+      </div>
+    </section>
+
+    <section class="screen" data-screen="demo" data-say="Lovely. <b>Twenty minutes, on a business like yours.</b>">
+      <div class="inner">
+        <div class="hero-img" style="background-image:url(/concept-d/s10.jpg)"><h3>See your business <em>in one place.</em></h3></div>
+        <div class="list">
+          <div class="row"><span class="ic"><i data-lucide="calendar"></i></span><div><b>Book 20 minutes</b><span>Pick a time that suits.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="monitor-play"></i></span><div><b>See it on work like yours</b><span data-needs="r14">From enquiry to final account, on the Northgate demo.</span><span data-until="r14">Projects, commercial and health and safety, on the Northgate demo.</span></div></div>
+          <div class="row"><span class="ic"><i data-lucide="hand-heart"></i></span><div><b>No obligation</b><span>No sales pressure, and an honest answer on which tier fits.</span></div></div>
+        </div>
+        <div class="next"><a class="btn" style="width:100%;max-width:420px" href="/contact?type=demo&amp;utm_source=website&amp;utm_medium=lucy&amp;utm_campaign=launch">Book a 20-minute demo <i data-lucide="arrow-right"></i></a></div>
+        <p class="foot">We reply within one working day with times for your demo.</p>
+      </div>
+    </section>
+  </main>
+</div>
+
+<button class="askfab" data-ask aria-label="Ask Lucy"><span class="mini"><video src="/concept-d/lucy-idle.mp4" muted loop playsinline autoplay disablepictureinpicture></video></span><b>Ask Lucy</b></button>
+
+<aside class="sheet" id="sheet" aria-label="Ask Lucy">
+  <div class="s-top"><span class="mini"><video src="/concept-d/lucy-idle.mp4" muted loop playsinline preload="none" disablepictureinpicture></video></span><div><b>Ask Lucy</b><span>Answers from approved Kenvio information</span></div><button id="sheetx" aria-label="Close"><i data-lucide="x"></i></button></div>
+  <div class="msgs" id="msgs" aria-live="polite"></div>
+  <div class="sugg" id="sugg"></div>
+  <form class="ask" id="sheetask" autocomplete="off"><input id="sheetq" placeholder="Ask about projects, pricing, H&amp;S…" aria-label="Your question"><button aria-label="Ask"><i data-lucide="arrow-up"></i></button></form>
+</aside>
+
+<div class="tourbar" id="tourbar" role="region" aria-label="Lucy's tour">
+  <span class="mini"><video src="/concept-d/lucy-idle.mp4" muted loop playsinline preload="none" disablepictureinpicture></video></span>
+  <span class="dots" id="tourdots" aria-hidden="true"></span>
+  <button class="resume" id="tourresume" type="button"><i data-lucide="corner-up-left"></i>Back to tour</button>
+  <button id="tourprev" aria-label="Previous stop"><i data-lucide="chevron-left"></i></button>
+  <button id="tourpause" aria-label="Pause"><i data-lucide="pause"></i></button>
+  <button id="tournext" aria-label="Next stop"><i data-lucide="chevron-right"></i></button>
+  <button id="tourend" aria-label="End the tour"><i data-lucide="x"></i></button>
+</div>
+<div class="tourend" id="tourendcard" role="dialog" aria-label="Explore more">
+  <button class="endx" id="endx" type="button" aria-label="Close"><i data-lucide="x"></i></button>
+  <b>That's Kenvio in a minute.</b>
+  <p>Want a closer look at any part?</p>
+  <div class="chips" id="deepdives"></div>
+  <div class="row2"><button class="btn ghost" data-ask>Ask me something</button><button class="btn" data-open="demo">Book a demo</button></div>
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Screen, full size">
+  <div class="lb-top"><b id="lbtitle"></b><button id="lbzoom" aria-label="Zoom"><i data-lucide="zoom-in"></i></button><button id="lbx" aria-label="Close"><i data-lucide="x"></i></button></div>
+  <div class="hint">Scroll to look around · tap the magnifier to fit</div><div class="lb-scroll"><img id="lbimg" alt=""></div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+
+<nav class="tabbar" id="tabbar" aria-label="Sections">
+  <button data-open="home" class="on"><i data-lucide="house"></i>Lucy</button>
+  <button data-open="journey"><i data-lucide="route"></i>Journey</button>
+  <button data-open="demos"><i data-lucide="monitor-play"></i>Watch</button>
+  <button data-ask><i data-lucide="message-circle"></i>Ask</button>
+  <button data-open="demo"><i data-lucide="calendar-check"></i>Demo</button>
+</nav>

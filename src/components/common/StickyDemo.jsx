@@ -43,7 +43,8 @@ export default function StickyDemo() {
     return () => window.removeEventListener("apex-cookie-consent", onConsent);
   }, []);
 
-  if (dismissed) return null;
+  // Resource product pages carry their own purchase bar and demo link.
+  if (dismissed || pathname.startsWith("/resources/")) return null;
 
   return (
     <AnimatePresence>

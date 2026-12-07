@@ -23,7 +23,7 @@ export default function CTASection() {
             See it for yourself.
           </h2>
           <p className="text-lg text-ink-secondary mb-10 max-w-xl mx-auto">
-            A 30-minute walkthrough of Kenvio on a job that looks like yours.
+            A 20-minute walkthrough of Kenvio on a job that looks like yours.
           </p>
 
           <Link to="/contact?type=demo">
